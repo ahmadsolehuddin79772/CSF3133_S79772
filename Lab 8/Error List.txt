@@ -1,0 +1,35 @@
+PROBLEM B — PART 1: ERROR LIST
+
+The following are the corrections made. Line numbers refer to the original given code in the lab sheet (pages 7–8), not the expanded final file.
+
+1. Error 1 (Line 6): rel="stylesheets" is invalid. Corrected to rel="stylesheet".
+2. Error 2 (Line 7–8): The Bootstrap CSS CDN filename was incorrect (.cs). Corrected to bootstrap.min.css. Bootstrap CSS is linked before css/theme.css.
+3. Error 3 (Line 9): The Bootstrap script used bootstrap.min.js in the head. Replaced with bootstrap.bundle.min.js at the end of the body so the bundle includes Popper and loads after the page content.
+4. Error 4 (Line 12): The navbar-expand-lg class was missing. Added navbar-expand-lg so the navigation expands horizontally on large screens.
+5. Error 5 (Line 14–15): data-toggle and data-target are Bootstrap 4 attributes. Replaced with data-bs-toggle and data-bs-target for Bootstrap 5.
+6. Error 6 (Line 19): The navigation list lacked responsive alignment. Added ms-auto to align the links to the right.
+7. Error 7 (Line 26): The .row was outside a .container. Wrapped the hero content in a .container.
+8. Error 8 (Line 27): col-md-13 is invalid because Bootstrap's grid has 12 columns. Replaced with col-12 / responsive grid columns.
+9. Error 9 (Line 30): The image had no .img-fluid class or alt attribute. The extended page uses a responsive CSS illustration with an accessible aria-label.
+10. Error 10 (Line 41): btn-primary-btn is not a Bootstrap class. Replaced with btn btn-primary.
+11. Error 11 (Line 48): btn-primary-btn is not a Bootstrap class. Replaced with btn btn-primary.
+12. Error 12 (Line 57): btn-primary-btn is not a Bootstrap class. Replaced with btn btn-primary.
+13. Error 13 (Line 68): form-controls is not a Bootstrap class. Corrected to form-control.
+14. Error 14 (CSS Line 1): root is not a valid root selector. Corrected to :root.
+15. Error 15 (CSS Line 2): The --bs-primary declaration was missing a semicolon. Added the semicolon.
+16. Error 16 (CSS Line 7): centre is not a valid CSS text-align value. Corrected to center.
+17. Error 17 (CSS Line 10): The margin-bottom declaration was missing a semicolon. Added the semicolon.
+18. Error 18 (CSS Line 13): .card:hovered is not a valid hover pseudo-class. Corrected to .card:hover.
+
+PROBLEM B — PART 2: EXTENSIONS
+
+1. Added semantic header, main and footer elements.
+2. Moved the page heading and hero content into the header and styled its background with background-size: cover and readable white text.
+3. Added the active class to the Home navigation link and styled it in theme.css.
+4. Converted all three products into Bootstrap cards with picture areas, prices and Add to Cart buttons.
+5. Used row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4 for the responsive product grid.
+6. Added Google Fonts for body text and headings, and set paragraph line-height to 1.6.
+7. Added a JavaScript cart counter that increases when Add to Cart is clicked.
+8. Added a cart modal showing each selected product and the total price.
+9. Added a Bootstrap toast confirming each item added to the cart.
+10. Added CSS comments to explain each section of theme.css.
