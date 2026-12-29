@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>EcoKampus Volunteer Day</title>
+    <link rel="stylesheet" href="lab7_ExerA.css">
+    <script src="lab7_ExerA.js" defer></script>
+</head>
+<body>
+    <nav class="side-nav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#slideshow">Activities</a>
+        <a href="#progress">Registration</a>
+        <a href="#faq">FAQ</a>
+    </nav>
+
+    <main>
+        <!-- Banner with transparent text overlay -->
+        <header class="banner" id="home">
+            <img src="https://images.unsplash.com/photo-1530789253388-582c481c54b0?auto=format&fit=crop&w=1600&q=85" alt="Students taking part in an outdoor environmental activity">
+            <div class="banner-shade"></div>
+            <h1 class="banner-text">EcoKampus Volunteer Day</h1>
+            <p class="banner-tagline">Small actions. Cleaner campus. Better future.</p>
+        </header>
+
+        <!-- Automatic slideshow of volunteer activities -->
+        <section class="section" id="slideshow">
+            <h2>Our Activities</h2>
+            <div class="slideshow" aria-label="Volunteer activity slideshow">
+                <div class="slide"><img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=1200&q=85" alt="Recycling materials"></div>
+                <div class="slide"><img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1200&q=85" alt="Young green plants"></div>
+                <div class="slide"><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=85" alt="Outdoor community activity"></div>
+            </div>
+        </section>
+
+        <!-- Volunteer progress bar and controls -->
+        <section class="section" id="progress">
+            <h2>Volunteer Registration Progress</h2>
+            <p id="progress-text" aria-live="polite">0%</p>
+            <div class="progress-container" role="progressbar" aria-label="Volunteer registration progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                <div class="progress-bar" id="bar"></div>
+            </div>
+            <p id="full-message" aria-live="polite"></p>
+            <button id="join" type="button">Join as Volunteer</button>
+            <button id="reset" type="button" class="secondary-button">Reset</button>
+        </section>
+
+        <!-- FAQ answers open and close independently -->
+        <section class="section" id="faq">
+            <h2>Frequently Asked Questions</h2>
+            <button class="collapsible" type="button" aria-expanded="false">Who can join?</button>
+            <div class="content"><p>All UMT students are welcome.</p></div>
+            <button class="collapsible" type="button" aria-expanded="false">Do I need experience?</button>
+            <div class="content"><p>No previous volunteering experience is required. Our team will guide you.</p></div>
+            <button class="collapsible" type="button" aria-expanded="false">What should I bring?</button>
+            <div class="content"><p>Bring a reusable water bottle, comfortable clothing and a positive attitude.</p></div>
+        </section>
+    </main>
+    <footer><p>EcoKampus Volunteer Day</p></footer>
+</body>
+</html>
